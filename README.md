@@ -5,7 +5,15 @@ A SaaS-style purchase approval workflow built on Oracle APEX. Requests move from
 **Live demo:** https://oracleapex.com/ords/r/haseeb_demos/purchase-request-approvals/dashboard
 (Use the role switch in the top bar to try Requester, Manager and Finance. No login needed.)
 
-<!-- Add screenshots here: dashboard-dark.png, requests.png, inbox.png, analytics.png -->
+![Dashboard](screenshots/dashboard.png)
+
+![Approval inbox](screenshots/approval-inbox.png)
+
+![Requests](screenshots/requests.png)
+
+![Analytics](screenshots/analytics.png)
+
+![Audit log](screenshots/audit-log.png)
 
 ## Features
 
